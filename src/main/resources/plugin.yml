@@ -1,0 +1,17 @@
+name: MbCombat
+version: 1.0.0
+main: dev.mbcombat.MbCombat
+api-version: '1.20'
+description: Mount & Blade style directional combat
+commands:
+  mbcombat:
+    description: Керування MbCombat
+    usage: /mbcombat <toggle|sensitivity|weapon|weapons|enemyarrow|reload>
+  war:
+    description: Система воєн між командами
+    usage: /war help
+    permission: mbcombat.admin
+permissions:
+  mbcombat.admin:
+    description: Перезавантаження конфігу
+    default: op
